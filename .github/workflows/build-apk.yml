@@ -4,7 +4,7 @@ Google configuration:
 - Android package: com.pesa.pesa_app
 - Drive API: Enabled
 - OAuth scope: https://www.googleapis.com/auth/drive.appdata
-- Web OAuth Client ID: [PASTE MY WEB CLIENT ID HERE]
+- Web OAuth Client ID: 806766295880-vl78a95bduaij1nf00jsejedh7d9pimk.apps.googleusercontent.com
 
 Requirements:
 
