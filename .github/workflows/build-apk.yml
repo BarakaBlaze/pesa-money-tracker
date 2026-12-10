@@ -1,0 +1,38 @@
+Now implement Google Drive backup and restore in my existing Pesa Money Tracker Flutter application.
+
+Google configuration:
+- Android package: com.pesa.pesa_app
+- Drive API: Enabled
+- OAuth scope: https://www.googleapis.com/auth/drive.appdata
+- Web OAuth Client ID: [PASTE MY WEB CLIENT ID HERE]
+
+Requirements:
+
+1. Use the official Google Drive API v3.
+2. Use a Flutter-compatible authentication integration. Do not use `googleapis_auth` directly in Flutter; use the appropriate Google Sign-In authorization extension.
+3. Request Drive authorization only when the user initiates backup or restore.
+4. Store backups in Google's hidden `appDataFolder`.
+5. Export the complete local application database and all necessary user data into a JSON backup file.
+6. Include backup version, creation date and application version in the backup.
+7. Implement:
+   - Backup Now
+   - Restore Backup
+   - Last Backup Date
+   - Backup Status
+   - Manual backup
+8. Before restoring, ask the user to confirm because restoration may overwrite existing local data.
+9. Never overwrite the local database before validating the downloaded backup.
+10. Handle network failures, expired tokens, missing backups and insufficient permissions.
+11. Ensure the backup belongs to the currently signed-in Google account.
+12. Prevent duplicate backup files; update the existing backup where possible.
+13. Show meaningful progress and success/error messages.
+14. Preserve the existing app design and functionality.
+
+Security:
+- Do not upload passwords or authentication tokens.
+- Consider encrypting sensitive financial data before uploading.
+- Do not request full Google Drive access. Use only drive.appdata.
+
+Before coding, inspect my existing database and identify every table, collection and important setting that must be included in the backup.
+
+Implement, test and document the complete backup and restore process.
